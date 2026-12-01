@@ -1,0 +1,2 @@
+dev01 from remote
+test git commit --amend from local
